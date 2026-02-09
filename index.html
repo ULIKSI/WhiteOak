@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WHITEOAK</title>
+  <link rel="stylesheet" href="./styles-v2.css" />
+</head>
+
+<body>
+
+  <!-- HERO -->
+  <header class="hero" id="top" aria-label="Hero">
+    <div class="hero__overlay" aria-hidden="true"></div>
+
+    <div class="container hero__inner">
+
+      <!-- NAV (Mobile) -->
+      <div class="nav nav--mobile">
+        <a class="brand" href="#top" aria-label="Whiteoak home">
+          <img class="brand__logo" src="./assets/Layer_1@2x.png" alt="WHITEOAK" onerror="this.style.display='none'" />
+          <span class="brand__text"></span>
+        </a>
+
+        <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+      <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+        <a href="#about">ABOUT US</a>
+        <a href="#contact">CONTACT</a>
+      </nav>
+
+      <!-- NAV (Desktop) -->
+      <div class="nav nav--desktop">
+        <a class="brand" href="#top" aria-label="Whiteoak home">
+          <img class="brand__logo" src="./assets/Layer_1@2x.png" alt="WHITEOAK" onerror="this.style.display='none'" />
+          <!--<span class="brand__text">WHITEOAK</span> --> 
+        </a>
+
+        <nav class="nav__links" aria-label="Desktop navigation">
+          <a href="#about">ABOUT US</a>
+          <a href="#contact">CONTACT</a>
+        </nav>
+      </div>
+
+      <div class="hero__text">
+        <h1 class="hero__title">WHITE OAK SOLAR</h1>
+        <p class="hero__subtitle">50 MW AC utility-scale PV in Kosovo</p>
+
+        <div class="hero__buttons">
+          <a class="btn btn--primary" href="#" target="_blank" rel="noopener">Download project teaser</a>
+          <a class="btn btn--ghost" href="#contact">Request data room access</a>
+        </div>
+      </div>
+
+    </div>
+  </header>
+
+
+  <!-- QUICK FACTS -->
+  <section class="section section--white" id="quick-facts" aria-label="Quick Facts">
+    <div class="container">
+      <h2 class="section__title">Quick Facts</h2>
+
+      <div class="qf-grid">
+        <article class="qf-card">
+          <img class="qf-icon" src="./assets/Thunderbolt Power Symbol.I02.2k 1.svg" alt="" />
+          <div class="qf-body">
+            <div class="qf-label">Capacity:</div>
+            <div class="qf-text">≈62.9 MWp DC / 50 MW AC</div>
+          </div>
+        </article>
+
+        <article class="qf-card">
+          <img class="qf-icon" src="./assets/Thunderbolt Power Symbol.I02.2k 1 (1).svg" alt="" />
+          <div class="qf-body">
+            <div class="qf-label">Site area:</div>
+            <div class="qf-text">610,000 m² (61 ha)</div>
+          </div>
+        </article>
+
+        <article class="qf-card">
+          <img class="qf-icon" src="./assets/Renewable Energy Icon Black.I02.2k 1.svg" alt="" />
+          <div class="qf-body">
+            <div class="qf-label">Grid:</div>
+            <div class="qf-text">110 kV KOSTT connection, 1.5 km away</div>
+          </div>
+        </article>
+
+        <article class="qf-card">
+          <img class="qf-icon" src="./assets/Thunderbolt Power Symbol.I02.2k 1 (2).svg" alt="" />
+          <div class="qf-body">
+            <div class="qf-label">Transformer:</div>
+            <div class="qf-text">50/63 MVA, OLTC</div>
+          </div>
+        </article>
+
+        <article class="qf-card">
+          <img class="qf-icon" src="./assets/Thunderbolt Power Symbol.I02.2k 1 (3).svg" alt="" />
+          <div class="qf-body">
+            <div class="qf-label">Status:</div>
+            <div class="qf-text">Advanced permits, RTB expected in ~6 months</div>
+          </div>
+        </article>
+
+        <article class="qf-card">
+          <img class="qf-icon" src="./assets/Thunderbolt Power Symbol.I02.2k 1 (4).svg" alt="" />
+          <div class="qf-body">
+            <div class="qf-label">Model:</div>
+            <div class="qf-text">Private merchant / bilateral PPA</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+
+ <!-- INVESTMENT THESIS -->
+
+<section class="investment" id="investment">
+  <div class="investment__bg" id="invBg"></div>
+  <div class="investment__overlay"></div>
+
+  <div class="container investment__inner">
+    <h3 class="inv-title" id="invTitle"> Kosovo still imports a notable share of its electricity and remains heavily coal-based, with a growing daytime power
+        variable. A private, well-permitted solar plant helps deliver local power, improves grid stability, and offers strong
+        investor economics.</h3>
+    <p class="inv-text" id="invText"></p>
+
+    <button class="inv-nav inv-nav--left" id="invPrev" aria-label="Previous slide">‹</button>
+    <button class="inv-nav inv-nav--right" id="invNext" aria-label="Next slide">›</button>
+
+    <div class="inv-dots" id="invDots" aria-label="Investment slides"></div>
+  </div>
+</section>
+
+
+  <!-- LOCATION & LAND TENURE -->
+  <section class="section section--wave" id="location" aria-label="Location and Land Tenure">
+    <div class="container center">
+      <h2 class="section__title">Location &amp; Land Tenure</h2>
+
+      <img class="land-panels" src="./assets/Solar Panels.H03.2k 2.png"Solar panel layout" />
+
+      <p class="p small">
+        The site covers 610,000 m² under the control of one private owner — the same person who owns White Oak L.L.C. This removes
+        the usual Balkan headache of fragmented plots. For investors, two structures are possible: (1) full purchase of the land into
+        the SPV, or (2) long-term lease on bankable terms.
+      </p>
+    </div>
+  </section>
+
+
+  <!-- TECHNOLOGY -->
+  <section class="technology" id="technology" aria-label="Technology">
+    <div class="tech__inner container">
+      <h2 class="tech-title">Technology</h2>
+
+      <div class="tech-stack">
+        <div class="tech-item tech-item--left">
+          <img class="tech-icon" src="./assets/Idea.svg" alt="" />
+          <div>
+            <div class="tech-head">System Overview</div>
+            <div class="tech-text">
+              The plant is configured as a ground-mounted PV park with ~114,000 Tier-1 mono/bifacial modules.
+            </div>
+          </div>
+        </div>
+
+        <div class="tech-step">
+          <img class="tech-mid-icon" src="./assets/Solar_Panel.svg" alt="" />
+          <div class="tech-card">
+            <div class="tech-card-title">Modules</div>
+            <div class="tech-text">
+              Tier-1 modules with ~25–30 year performance warranties and ~0.5% annual degradation.
+            </div>
+          </div>
+        </div>
+
+        <div class="tech-step">
+          <img class="tech-mid-icon" src="./assets/Eco_Factory.png" alt="" />
+          <div class="tech-card">
+            <div class="tech-card-title">Inverters &amp; MV Collection</div>
+            <div class="tech-text">
+              Central inverters in 3–5 MW blocks; MV step-up to 20–33 kV ring; SCADA-ready.
+            </div>
+          </div>
+        </div>
+
+        <div class="tech-step">
+          <img class="tech-mid-icon" src="./assets/Charging_Station.svg" alt="" />
+          <div class="tech-card">
+            <div class="tech-card-title">Substation &amp; Grid</div>
+            <div class="tech-text">
+              Dedicated substation from MV to 110 kV with ~50/63 MVA transformer and protections.
+            </div>
+          </div>
+        </div>
+
+        <div class="tech-step">
+          <img class="tech-mid-icon" src="./assets/Girl.svg" alt="" />
+          <div class="tech-card">
+            <div class="tech-card-title">O&amp;M</div>
+            <div class="tech-text">
+              Remote monitoring, maintenance planning, vegetation management, and performance tracking.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ABOUT + VIDEO -->
+<section class="section section--light" id="about" aria-label="About">
+    <div class="container about-grid">
+
+      <div class="about-box">
+        <h2 class="about-title">ABOUT WHITE OAK</h2>
+        <p class="p">
+          ABOUT WHITE OAK White Oak L.L.C. is a Kosovo-based project development company focused on private renewables — solar first, storage-ready. The company works from the same premises as ECMI Kosovo in Prishtina, which gives it strong administrative and community links. The founder is also the landowner of the Beli Dub site, which is why the project has unusually clean land title for the region.
+        </p>
+      </div>
+
+      <div class="video-box" id="video" aria-label="Project video">
+        <video class="video-file" controls playsinline preload="metadata" controlsList="nodownload" oncontextmenu="return false;">
+          <source src="./assets/Beli Dub_White OAK.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- FOOTER / CONTACT -->
+  <footer class="footer" id="contact" aria-label="Contact">
+    <div class="container footer__inner">
+      <div class="footer__col">
+        <div class="footer__title">CONTACT</div>
+        <div class="footer__text">Email: admin@whiteoakenergy.org</div>
+        
+      </div>
+
+      <div class="footer__col footer__center">
+        <img class="footer__logo" src="./assets/Layer_1@2x.png" alt="WHITEOAK" />
+        <div class="social">
+          <a href="#" aria-label="LinkedIn">
+            <img src="./assets/Vector (2).png" alt="" />
+          </a>
+          <a href="#" aria-label="Facebook">
+            <img src="./assets/Vector (1).png" alt="" />
+          </a>
+          <a href="#" aria-label="Instagram">
+            <img src="./assets/Vector.png" alt="" />
+          </a>
+        </div>    
+      </div>
+
+      <div class="footer__col">
+        <div class="footer__text">White Oak L.L.C. / Beli Dub Solar</div>
+        <div class="footer__text">R. Luan Haradinaj, Nr. 115</div>
+        <div class="footer__text">10000 Prishtina, Republic of Kosovo</div>
+      </div>
+    </div>
+  </footer>
+
+
+<script>
+  const burger = document.querySelector(".burger");
+  const menu = document.getElementById("mobileMenu");
+
+  if (burger && menu) {
+    // start CLOSED
+    menu.classList.remove("is-open");
+    burger.setAttribute("aria-expanded", "false");
+
+    burger.addEventListener("click", () => {
+      const isOpen = menu.classList.toggle("is-open");
+      burger.setAttribute("aria-expanded", String(isOpen));
+    });
+
+    // close menu when a link is clicked
+    menu.querySelectorAll("a").forEach((a) => {
+      a.addEventListener("click", () => {
+        menu.classList.remove("is-open");
+        burger.setAttribute("aria-expanded", "false");
+      });
+    });
+  }
+</script>
+
+
+  <script>
+  const slides = [
+    {
+      img: "./assets/solar-panel-photovoltaic-renewable-2025-06-05-13-02-10-utc 1.jpg",
+      title: "Investment Thesis Facts",
+      text: "Kosovo still imports a notable share of its electricity and remains heavily coal-based. A well-permitted solar plant can provide stable generation and long-term returns."
+    },
+    {
+      img: "./assets/sp1.jpg",
+      title: "Grid & Bankability",
+      text: "Advanced permitting and clear land status reduce execution risk. Proximity to grid infrastructure supports a bankable structure and reliable connection pathway."
+    },
+    {
+      img: "./assets/sp2.jpg",
+      title: "Return Profile",
+      text: "The project can be financed through standard structures, with returns supported by long-term offtake options and strong demand for clean power."
+    }
+  ];
+
+  let index = 0;
+
+  const bg = document.getElementById("invBg");
+  const titleEl = document.getElementById("invTitle");
+  const textEl = document.getElementById("invText");
+  const prevBtn = document.getElementById("invPrev");
+  const nextBtn = document.getElementById("invNext");
+  const dotsWrap = document.getElementById("invDots");
+
+  slides.forEach(s => { const i = new Image(); i.src = s.img; });
+
+  function renderDots(){
+    dotsWrap.innerHTML = slides.map((_, i) =>
+      `<button class="inv-dot ${i===index ? "is-active" : ""}" aria-label="Go to slide ${i+1}" data-i="${i}"></button>`
+    ).join("");
+
+    dotsWrap.querySelectorAll(".inv-dot").forEach(dot=>{
+      dot.addEventListener("click", () => {
+        index = Number(dot.dataset.i);
+        showSlide(index);
+      });
+    });
+  }
+
+  function showSlide(i){
+    const s = slides[i];
+
+    bg.style.opacity = 0;
+    setTimeout(() => {
+      bg.style.backgroundImage = `url('${s.img}')`;
+      bg.style.opacity = 1;
+    }, 160);
+
+    titleEl.textContent = s.title;
+    textEl.textContent = s.text;
+
+    renderDots();
+  }
+
+  prevBtn.addEventListener("click", () => {
+    index = (index - 1 + slides.length) % slides.length;
+    showSlide(index);
+  });
+
+  nextBtn.addEventListener("click", () => {
+    index = (index + 1) % slides.length;
+    showSlide(index);
+  });
+
+  // swipe for mobile
+  let startX = 0;
+  bg.addEventListener("touchstart", (e) => {
+    startX = e.touches[0].clientX;
+  }, { passive: true });
+
+  bg.addEventListener("touchend", (e) => {
+    const endX = e.changedTouches[0].clientX;
+    const dx = endX - startX;
+    if (Math.abs(dx) > 50) (dx > 0 ? prevBtn : nextBtn).click();
+  }, { passive: true });
+
+  showSlide(index);
+</script>
+
+</body>
+</html>
